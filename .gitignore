@@ -1,0 +1,42 @@
+# ---- Secrets (NEVER commit) ----
+kaggle.json
+access_token
+.kaggle/
+.env
+*.key
+
+# ---- Dataset (large; link to Kaggle in README instead) ----
+data/
+chest_xray/
+chest-xray-pneumonia*
+*.zip
+
+# ---- Model weights (large) ----
+*.keras
+*.h5
+*.weights.h5
+*.pb
+saved_model/
+
+# ---- Outputs: ignore everything except small result files ----
+outputs/*
+!outputs/test_metrics.json
+!outputs/confusion_matrix.png
+!outputs/roc.png
+!outputs/training_curves.png
+!outputs/gradcam/
+!outputs/gradcam/*.png
+
+# ---- Python / environment ----
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
