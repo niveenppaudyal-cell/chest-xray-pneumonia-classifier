@@ -1,0 +1,17 @@
+{
+  "auc": 0.9738439623055007,
+  "accuracy": 0.8653846153846154,
+  "sensitivity_recall_pneumonia": 0.9923076923076923,
+  "specificity": 0.6538461538461539,
+  "precision_pneumonia": 0.8269230769230769,
+  "confusion_matrix": [
+    [
+      153,
+      81
+    ],
+    [
+      3,
+      387
+    ]
+  ]
+}
