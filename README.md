@@ -38,15 +38,15 @@ Confusion matrix (rows = true, columns = predicted):
 | **True Normal** | 153 | 81 |
 | **True Pneumonia** | 3 | 387 |
 
-![ROC curve](outputs/roc.png)
-![Confusion matrix](outputs/confusion_matrix.png)
+![ROC curve](outputs/outputs/roc.png)
+![Confusion matrix](outputs/outputs/confusion_matrix.png)
 
 **Summary.** The model separates normal from pneumonia well (AUC 0.974) and misses very few pneumonia cases (3 false negatives). Most errors are false positives (81), so it behaves like a cautious screening model. This is likely due to class imbalance in the training data (about 3:1 pneumonia to normal) and a distribution shift between the training and test sets. The 0.5 threshold was not tuned; the high AUC suggests specificity could improve with a threshold selected on the validation set.
 
 ### Grad-CAM examples
 
-![Grad-CAM example 1](outputs/gradcam/EXAMPLE_1_gradcam.png)
-![Grad-CAM example 2](outputs/gradcam/EXAMPLE_2_gradcam.png)
+![Grad-CAM example 1](outputs/outputs/gradcam/IM-0046-0001_gradcam.png)
+![Grad-CAM example 2](outputs/outputs/gradcam/NORMAL2-IM-0259-0001_gradcam.png)
 
 
 ## Limitations 
